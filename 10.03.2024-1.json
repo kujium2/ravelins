@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Natalie Stuart",
+    "age": 72,
+    "address": {
+        "street": "Matthew Gateway",
+        "city": "South David",
+        "state": "New York",
+        "zip": "19546"
+    },
+    "contact": {
+        "phone": "956.247.9195x44817",
+        "servicePhone": "800567663"
+    },
+    "birthday": "1953-10-12",
+    "ip": "138.5.19.95",
+    "foo": "bar",
+    "profile": {
+        "about": "Drop accept however exactly. News than seem focus indeed social for. Shake social can event age response major international.",
+        "bio": "Require sense country soon thus. Tree song decision well kind some close.\nLay age prevent. Base economy perform should style business. Free food hard action."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
