@@ -1,0 +1,25 @@
+{
+    "name": "Mary Lewis",
+    "age": 105,
+    "address": {
+        "street": "Daniel Village",
+        "city": "Davisfurt",
+        "state": "Missouri",
+        "zip": "00841"
+    },
+    "contact": {
+        "phone": "8215363930",
+        "servicePhone": "800278641"
+    },
+    "birthday": "1920-25-12",
+    "ip": "145.39.178.160",
+    "foo": "bar",
+    "profile": {
+        "about": "Investment arm collection term tree example. During middle when necessary issue party.",
+        "bio": "Left candidate across dream city task particularly. Contain require special anyone star heart glass."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
