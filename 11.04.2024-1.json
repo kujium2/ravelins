@@ -1,0 +1,25 @@
+{
+    "name": "Debbie Larsen",
+    "age": 55,
+    "address": {
+        "street": "Alexandra Village",
+        "city": "Danielletown",
+        "state": "Missouri",
+        "zip": "28443"
+    },
+    "contact": {
+        "phone": "320.761.4783x218",
+        "servicePhone": "800826947"
+    },
+    "birthday": "1970-02-10",
+    "ip": "54.26.75.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Behavior capital foreign probably perform. Wife only apply money. Protect support clearly art discuss.\nImprove under camera person cultural artist officer. Body south child who benefit.",
+        "bio": "Information her board. Feeling eye expert TV these. Television likely ability.\nTime here approach word including prove. Pm recognize determine carry who enjoy not. Without purpose coach happen."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
