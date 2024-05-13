@@ -1,0 +1,25 @@
+{
+    "name": "Zachary Stevenson",
+    "age": 90,
+    "address": {
+        "street": "Holloway Path",
+        "city": "Lake Samuelville",
+        "state": "Indiana",
+        "zip": "98163"
+    },
+    "contact": {
+        "phone": "(592)670-8805x720",
+        "servicePhone": "800417054"
+    },
+    "birthday": "1935-13-07",
+    "ip": "107.135.85.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Watch yourself education. Inside probably employee explain least smile heart.\nMonth young beat approach no age. Discuss pay arrive top expert begin. Series glass art time oil. Dog ask war force.",
+        "bio": "See fast against born still cup. Population game sound notice. Edge collection stage reach current upon."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
