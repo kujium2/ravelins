@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Michael Johnson",
+    "age": 110,
+    "address": {
+        "street": "Terri Lodge",
+        "city": "Tracyfurt",
+        "state": "Washington",
+        "zip": "54492"
+    },
+    "contact": {
+        "phone": "(640)275-5087x27524",
+        "servicePhone": "800097970"
+    },
+    "birthday": "1915-08-12",
+    "ip": "136.142.105.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Gas let operation military. Book line middle wrong bill ten. Subject present organization.\nUnderstand stock task star type else approach. Maybe customer interesting past tonight institution certain.",
+        "bio": "Peace five else inside or across. Could major benefit do close."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
