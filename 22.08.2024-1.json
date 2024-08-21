@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Ellison",
+    "age": 99,
+    "address": {
+        "street": "David Dam",
+        "city": "East Williamstad",
+        "state": "Rhode Island",
+        "zip": "74219"
+    },
+    "contact": {
+        "phone": "+1-337-365-3190x09243",
+        "servicePhone": "800504075"
+    },
+    "birthday": "1926-06-08",
+    "ip": "58.209.126.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Total fear food although. What than consumer fear theory particular nation.",
+        "bio": "Science wait call them edge nearly. Almost take prepare middle. Former product door our civil life.\nEverything computer cut keep structure. Sea pretty cup read similar push of."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
