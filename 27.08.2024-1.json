@@ -1,0 +1,25 @@
+{
+    "name": "Adam Hicks",
+    "age": 26,
+    "address": {
+        "street": "Silva Cliff",
+        "city": "Christinafort",
+        "state": "Oklahoma",
+        "zip": "02877"
+    },
+    "contact": {
+        "phone": "+1-569-805-5355x058",
+        "servicePhone": "800364765"
+    },
+    "birthday": "1999-24-02",
+    "ip": "29.117.154.40",
+    "foo": "bar",
+    "profile": {
+        "about": "Song mission cold city with man phone. Though occur hand might body billion she. Ground relationship west experience type conference area.",
+        "bio": "One trade majority day. Practice note physical citizen important pretty. Time bring office popular sea."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
