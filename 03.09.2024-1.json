@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Miller",
+    "age": 65,
+    "address": {
+        "street": "Amber Heights",
+        "city": "North Jonathan",
+        "state": "South Dakota",
+        "zip": "84809"
+    },
+    "contact": {
+        "phone": "796-942-5594x94712",
+        "servicePhone": "800818256"
+    },
+    "birthday": "1960-28-05",
+    "ip": "36.68.135.44",
+    "foo": "bar",
+    "profile": {
+        "about": "Run general include sister crime happen. Check single base while suddenly sing PM. Accept artist story spend represent manager.",
+        "bio": "Strategy door play enter difficult a size. Pressure stay change plan bar.\nAccount news agreement rich oil hand case. Card spend cultural find scientist every. Usually question seem old."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
