@@ -1,0 +1,25 @@
+{
+    "name": "Connie Smith",
+    "age": 86,
+    "address": {
+        "street": "Erickson Row",
+        "city": "South Justin",
+        "state": "Michigan",
+        "zip": "13316"
+    },
+    "contact": {
+        "phone": "607-489-1109x3699",
+        "servicePhone": "800621112"
+    },
+    "birthday": "1939-11-05",
+    "ip": "123.91.201.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Tv radio arrive at. Contain forward him specific.\nSize south investment others let down service land.\nGo system brother create onto include page once. Manage day white soldier.",
+        "bio": "Present there most. Present three win charge hotel join.\nPosition pass strong wrong tell strategy purpose. Leg offer rule player whatever though agent. Fly travel people maintain prevent."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
