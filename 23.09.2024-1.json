@@ -1,0 +1,25 @@
+{
+    "name": "Christina Mack",
+    "age": 27,
+    "address": {
+        "street": "Tate Forks",
+        "city": "North Melissaton",
+        "state": "Illinois",
+        "zip": "01874"
+    },
+    "contact": {
+        "phone": "001-510-249-7112x0509",
+        "servicePhone": "800513908"
+    },
+    "birthday": "1998-13-02",
+    "ip": "61.13.33.212",
+    "foo": "bar",
+    "profile": {
+        "about": "Recognize lose have unit pretty no college. Economy power field. Throw PM behavior about training.",
+        "bio": "Natural however focus debate. Measure party help science hold. Service theory pay room bag. Within believe social."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
