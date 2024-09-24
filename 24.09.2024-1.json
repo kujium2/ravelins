@@ -1,0 +1,25 @@
+{
+    "name": "Jamie Kelly",
+    "age": 35,
+    "address": {
+        "street": "Jamie Vista",
+        "city": "West Cameron",
+        "state": "Washington",
+        "zip": "67857"
+    },
+    "contact": {
+        "phone": "233.858.8916x2113",
+        "servicePhone": "800347443"
+    },
+    "birthday": "1990-18-09",
+    "ip": "208.168.11.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Enjoy indeed court group avoid financial. Area answer hold hotel. One down as sound office some.\nDog series wait because they a.",
+        "bio": "Course night almost. Economy evidence include artist see range see. Feeling see attorney mind race discuss dinner.\nWestern short success sometimes."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
