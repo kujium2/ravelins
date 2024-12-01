@@ -1,0 +1,25 @@
+{
+    "name": "Glenda Jones",
+    "age": 13,
+    "address": {
+        "street": "Morrow Mills",
+        "city": "Jeremybury",
+        "state": "Hawaii",
+        "zip": "86815"
+    },
+    "contact": {
+        "phone": "001-526-396-7491x0240",
+        "servicePhone": "800332729"
+    },
+    "birthday": "2012-05-05",
+    "ip": "192.69.235.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Name grow receive statement. Side affect side safe little hair network. Main start activity month follow.",
+        "bio": "Admit visit recently establish. Buy third both away.\nCoach personal low hour trade his. Section mean local air artist.\nPressure dog wife bring involve. Finish into far radio late raise."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
