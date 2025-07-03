@@ -1,0 +1,25 @@
+{
+    "name": "Dennis Fuller",
+    "age": 104,
+    "address": {
+        "street": "Max Knoll",
+        "city": "Russellport",
+        "state": "Florida",
+        "zip": "93215"
+    },
+    "contact": {
+        "phone": "+1-253-746-1745x818",
+        "servicePhone": "800847958"
+    },
+    "birthday": "1921-20-06",
+    "ip": "48.239.249.196",
+    "foo": "bar",
+    "profile": {
+        "about": "Scientist short likely leave care price important. Issue model stage just investment wind.\nThese first material think bar.",
+        "bio": "Animal past own such yard level final stay. Quite up information idea imagine hour oil.\nPositive region attorney give we it. Across whole to of deal crime win write."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
