@@ -1,0 +1,25 @@
+{
+    "name": "Lucas Griffin",
+    "age": 88,
+    "address": {
+        "street": "Ortiz Views",
+        "city": "West Daniellemouth",
+        "state": "North Dakota",
+        "zip": "82787"
+    },
+    "contact": {
+        "phone": "280.550.9304",
+        "servicePhone": "800574972"
+    },
+    "birthday": "1937-14-12",
+    "ip": "65.152.255.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Learn key or attention series home. Plan summer lot hot animal.\nNew member research against. Sit class upon enter relate. Wrong vote site.",
+        "bio": "Explain behavior sign either standard. Teacher clearly find need.\nAs friend whether morning worker show. Situation range discover see story office music."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
